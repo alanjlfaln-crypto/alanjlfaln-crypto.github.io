@@ -9,7 +9,7 @@ def pixel(x, y):
         r, g, b = 250, 250, 252
         # triángulo «play»
         if -120 < dx < 170 and abs(dy) < (170 - dx) * 0.62 and dx > -120:
-            r, g, b = 235, 60, 90
+            r, g, b = 70, 70, 190
     return bytes((r, g, b))
 filas = b"".join(b"\x00" + b"".join(pixel(x, y) for x in range(N)) for y in range(N))
 def trozo(tipo, datos):
